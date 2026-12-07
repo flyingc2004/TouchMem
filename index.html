@@ -107,23 +107,53 @@
     </section>
     <section id="demos" class="section" aria-labelledby="demos-title">
       <h2 id="demos-title">Demonstrations</h2>
-      <p class="section-intro">Tactile feedback in real-world manipulation and simulated contact-rich tasks.</p>
       <div class="demo-grid">
         <figure class="demo">
-          <div class="demo-media demo-placeholder" role="img" aria-label="Bulb Tightening video placeholder"></div>
-          <figcaption><div class="demo-title"><h3>Bulb Tightening</h3><span class="tag">Real robot</span></div><p>Tactile stopping</p></figcaption>
+          <video class="demo-media" controls muted loop playsinline preload="none" width="960" height="540" poster="assets/demos/real-bulb.jpg" aria-label="Real-robot bulb tightening, excerpt from the project overview">
+            <source src="assets/demos/real-bulb.mp4" type="video/mp4">
+            <a href="assets/demos/real-bulb.mp4">Download the bulb-tightening video</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Bulb Tightening</h3><span class="tag">Real robot</span></div></figcaption>
         </figure>
         <figure class="demo">
-          <div class="demo-media demo-placeholder" role="img" aria-label="Weight Sorting video placeholder"></div>
-          <figcaption><div class="demo-title"><h3>Weight Sorting</h3><span class="tag">Real robot</span></div><p>Shear reveals weight</p></figcaption>
+          <video class="demo-media" controls muted loop playsinline preload="none" width="960" height="540" poster="assets/demos/real-weight.jpg" aria-label="Real-robot weight sorting, excerpt from the project overview">
+            <source src="assets/demos/real-weight.mp4" type="video/mp4">
+            <a href="assets/demos/real-weight.mp4">Download the weight-sorting video</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Weight Sorting</h3><span class="tag">Real robot</span></div></figcaption>
         </figure>
         <figure class="demo">
-          <div class="demo-media demo-placeholder" role="img" aria-label="Piano Playing video placeholder"></div>
-          <figcaption><div class="demo-title"><h3>Piano Playing</h3><span class="tag">Simulation</span></div><p>Force-guided notes</p></figcaption>
+          <video class="demo-media" controls muted loop playsinline preload="none" width="960" height="540" poster="assets/demos/sim-bulb.jpg" aria-label="Successful simulated bulb tightening using a frozen initial skill library">
+            <source src="assets/demos/sim-bulb.mp4" type="video/mp4">
+            <a href="assets/demos/sim-bulb.mp4">Download the simulated bulb-tightening video</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Bulb Tightening</h3><span class="tag">Frozen initial library</span></div></figcaption>
         </figure>
         <figure class="demo">
-          <div class="demo-media demo-placeholder" role="img" aria-label="Blind Retrieval video placeholder"></div>
-          <figcaption><div class="demo-title"><h3>Blind Retrieval</h3><span class="tag">Simulation</span></div><p>Texture-guided retrieval</p></figcaption>
+          <video class="demo-media" controls muted loop playsinline preload="none" width="960" height="540" poster="assets/demos/can-select.jpg" aria-label="Successful Can Select execution using sixteen frozen transfer skills">
+            <source src="assets/demos/can-select.mp4" type="video/mp4">
+            <a href="assets/demos/can-select.mp4">Download the Can Select video</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Can Select</h3><span class="tag">Frozen-skill transfer</span></div></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="failures" class="section" aria-labelledby="failures-title">
+      <h2 id="failures-title">Failure Analysis</h2>
+      <div class="demo-grid">
+        <figure class="demo">
+          <video class="demo-media" controls muted loop playsinline preload="none" width="960" height="540" poster="assets/demos/skillopt-bulb-fracture.jpg" aria-label="Bulb fracture in a SkillOpt baseline run, shown at 0.15 times the recorded playback speed">
+            <source src="assets/demos/skillopt-bulb-fracture.mp4" type="video/mp4">
+            <a href="assets/demos/skillopt-bulb-fracture.mp4">Download the bulb-fracture video</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Bulb Fracture</h3><span class="tag">SkillOpt · 0.15×</span></div></figcaption>
+        </figure>
+        <figure class="demo">
+          <video class="demo-media" controls muted loop playsinline preload="none" width="960" height="540" poster="assets/demos/full-library-transfer-failure.jpg" aria-label="Cylinder collision during compositional matching with the frozen full skill library">
+            <source src="assets/demos/full-library-transfer-failure.mp4" type="video/mp4">
+            <a href="assets/demos/full-library-transfer-failure.mp4">Download the transfer-collision video</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Transfer Collision</h3><span class="tag">Frozen full library</span></div></figcaption>
         </figure>
       </div>
     </section>

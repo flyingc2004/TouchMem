@@ -86,7 +86,8 @@
   hover.addEventListener('change', () => controlUpdates.forEach(update => update()));
   function respectReducedMotion() {
     demoVideos.forEach(video => {
-      video.autoplay = !motion.matches;
+      video.autoplay = false;
+      video.loop = !motion.matches;
       if (motion.matches) video.pause();
     });
     controlUpdates.forEach(update => update());
