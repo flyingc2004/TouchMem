@@ -4,80 +4,80 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TouchMem: Improving Embodied Coding Agents with Tactile Memory</title>
-  <meta name="description" content="TouchMem enables VLM-based coding agents to acquire, remember, and reuse tactile manipulation skills. Read the paper and watch the project video.">
-  <link rel="alternate" type="application/pdf" href="assets/touchmem-paper.pdf" title="TouchMem paper">
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #fafaf7;
-      --ink: #152d29;
-      --text: #334b45;
-      --accent: #006d5a;
-      --rule: #d9e0da;
-      font-family: "Inter", "Source Sans 3", Arial, sans-serif;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); }
-    main { width: min(960px, calc(100% - 48px)); margin: 0 auto; padding: clamp(32px, 4vw, 56px) 0 60px; }
-    header { margin: 0 auto clamp(23px, 3vw, 36px); text-align: center; }
-    h1, h2, p { margin: 0; }
-    .name { display: block; font-size: clamp(2.65rem, 5.9vw, 4.85rem); font-weight: 750; line-height: 1; letter-spacing: -.065em; }
-    .name span { color: var(--accent); }
-    .title { display: block; max-width: 37ch; margin: 11px auto 0; font-size: clamp(1.25rem, 2.15vw, 1.9rem); font-weight: 600; line-height: 1.18; letter-spacing: -.028em; text-wrap: balance; }
-    .authors, .affiliations { padding: 0; list-style: none; text-wrap: balance; }
-    .authors { margin: 20px auto 0; font-size: clamp(1rem, 1.4vw, 1.13rem); font-weight: 600; line-height: 1.8; }
-    .authors li { display: inline-block; margin: 0 .32em; white-space: nowrap; }
-    sup { color: var(--accent); font-size: .65em; line-height: 0; }
-    .authors sup { margin-left: .12em; }
-    .affiliations { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px 20px; margin: 5px auto 0; color: var(--text); font-size: .95rem; line-height: 1.5; }
-    .affiliations sup { margin-right: .25em; }
-    nav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 19px; }
-    nav a { display: inline-flex; min-height: 40px; align-items: center; padding: 0 16px; border: 1px solid var(--rule); border-radius: 999px; background: white; color: var(--text); text-decoration: none; font-size: .94rem; font-weight: 600; }
-    nav a:hover { border-color: var(--accent); color: var(--accent); }
-    nav .paper-link { background: var(--accent); color: white; border-color: var(--accent); }
-    nav .paper-link:hover { background: #005244; color: white; }
-    [id] { scroll-margin-top: 20px; }
-    video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #101a1b; border-radius: 10px; }
-    a { color: var(--accent); }
-    :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-    .paper-text { max-width: 760px; margin: clamp(28px, 4vw, 48px) auto 0; padding-top: 21px; border-top: 1px solid var(--rule); }
-    .paper-text h2 { margin-bottom: 12px; font-size: clamp(1.35rem, 2vw, 1.7rem); line-height: 1.2; letter-spacing: -.03em; }
-    .paper-text p { color: var(--text); font-size: clamp(1rem, 1.25vw, 1.075rem); line-height: 1.7; }
-    @media (max-width: 560px) {
-      main { width: calc(100% - 32px); padding-bottom: 36px; }
-      video { border-radius: 6px; }
-    }
-  </style>
+  <meta name="description" content="TouchMem enables embodied coding agents to acquire, remember, and reuse tactile manipulation skills.">
+  <meta name="theme-color" content="#006d5a">
+  <link rel="canonical" href="https://flyingc2004.github.io/TouchMem/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TouchMem: Improving Embodied Coding Agents with Tactile Memory">
+  <meta property="og:description" content="TouchMem enables embodied coding agents to acquire, remember, and reuse tactile manipulation skills.">
+  <meta property="og:url" content="https://flyingc2004.github.io/TouchMem/">
+  <meta property="og:image" content="https://flyingc2004.github.io/TouchMem/assets/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TouchMem robot sorting bottle weights with wrist-camera and Xense tactile views.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TouchMem: Improving Embodied Coding Agents with Tactile Memory">
+  <meta name="twitter:description" content="TouchMem enables embodied coding agents to acquire, remember, and reuse tactile manipulation skills.">
+  <meta name="twitter:image" content="https://flyingc2004.github.io/TouchMem/assets/social-preview.jpg">
+  <meta name="twitter:image:alt" content="TouchMem robot sorting bottle weights with wrist-camera and Xense tactile views.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="alternate" type="application/pdf" href="https://arxiv.org/pdf/2612.01109" title="TouchMem paper on arXiv">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#abstract">Skip to content</a>
+  <div class="sticky-bar" id="sticky-bar" inert aria-hidden="true">
+    <div class="sticky-inner">
+      <a class="brand" href="#top" aria-label="TouchMem — back to top">Touch<span>Mem</span></a>
+      <nav class="section-nav" aria-label="Page sections">
+        <a href="#abstract">Abstract</a>
+        <a href="#method">Method</a>
+        <a href="#demos">Demos</a>
+        <a href="#bibtex">BibTeX</a>
+      </nav>
+      <a class="sticky-paper" href="https://arxiv.org/pdf/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg><span>Paper</span></a>
+    </div>
+  </div>
   <main>
-    <header>
-      <h1><span class="name">Touch<span>Mem</span></span> <span class="title">Improving Embodied Coding Agents with Tactile Memory</span></h1>
+    <header class="hero-header" id="hero-header">
+      <h1><span class="name">Touch<span>Mem</span></span><span class="title">Improving Embodied Coding Agents with Tactile Memory</span></h1>
       <ul class="authors" aria-label="Authors">
-        <li>Jizhong Li<sup>1</sup></li>
-        <li>Mufan Shi<sup>1</sup></li>
-        <li>Nan Min<sup>1</sup></li>
-        <li>DaLi Zhou<sup>1</sup></li>
-        <li>Shunlin Lu<sup>2</sup></li>
-        <li>Ziyi Ye<sup>1</sup></li>
-        <li>Zuxuan Wu<sup>1,2</sup></li>
-        <li>Yu-Gang Jiang<sup>1</sup></li>
+        <li>Jizhong Li<sup>1,2</sup></li>
+        <li>Mufan Shi<sup>1,2</sup></li>
+        <li>Nan Min<sup>1,2</sup></li>
+        <li>DaLi Zhou<sup>1,2</sup></li>
+        <li>Shunlin Lu<sup>3</sup></li>
+        <li>Ziyi Ye<sup>1,2</sup></li>
+        <li>Zuxuan Wu<sup>1,2,3</sup></li>
+        <li>Yu-Gang Jiang<sup>1,2</sup></li>
       </ul>
       <ul class="affiliations" aria-label="Affiliations">
         <li><sup>1</sup>Institute of Trustworthy Embodied AI, Fudan University</li>
-        <li><sup>2</sup>NeoteAI</li>
+        <li><sup>2</sup>Shanghai Key Laboratory of Multimodal Embodied AI</li>
+        <li><sup>3</sup>NeoteAI</li>
       </ul>
-      <nav aria-label="Project resources">
-        <a class="paper-link" href="assets/touchmem-paper.pdf">Paper (PDF)</a>
-        <a href="https://github.com/FVL-Repo/TouchMem">Code</a>
-        <a href="#video">Video</a>
-        <a href="#abstract">Abstract</a>
+      <nav class="resource-nav" aria-label="Project resources">
+        <a class="resource-button primary" href="https://arxiv.org/pdf/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg><span>Paper (PDF)</span></a>
+        <a class="resource-button" href="https://arxiv.org/abs/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7M21 3 11 13"/><path d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/></svg><span>arXiv</span></a>
+        <a class="resource-button" href="https://github.com/FVL-Repo/TouchMem"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg><span>Code</span></a>
       </nav>
     </header>
-    <video id="video" controls playsinline preload="metadata" width="1920" height="1080" poster="assets/poster.jpg" aria-label="TouchMem project video">
-      <source src="assets/touchmem-demo.mp4" type="video/mp4">
-      <a href="assets/touchmem-demo.mp4">Download the TouchMem video</a>
-    </video>
+    <div class="hero-video-frame">
+      <video id="video" controls playsinline preload="none" width="1920" height="1080" poster="assets/hero-cover.jpg" aria-label="TouchMem full project video, 1 minute 53 seconds">
+        <source src="assets/touchmem-demo.mp4" type="video/mp4">
+        <a href="assets/touchmem-demo.mp4">Download the TouchMem video</a>
+      </video>
+      <button class="hero-play" id="play-project-video" type="button" hidden aria-label="Play full project video"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg></button>
+    </div>
+    <section class="summary" aria-label="TouchMem at a glance">
+      <p class="tldr"><strong>TL;DR</strong> TouchMem turns touch into reusable memory, enabling coding agents to acquire, remember, and reuse contact-rich manipulation skills.</p>
+      <dl class="metrics">
+        <div class="metric"><dt>Representation Avg. SR</dt><dd class="value">86.3%</dd><dd class="context">8 simulation tasks · Table 1</dd></div>
+        <div class="metric"><dt>Memory Avg. SR</dt><dd class="value">77.5%</dd><dd class="context">8 simulation tasks · Table 2</dd></div>
+        <div class="metric"><dt>Fewer VLM Tokens</dt><dd class="value">81×</dd><dd class="context">vs. GPT-6-Astra Direct · Table 3</dd></div>
+      </dl>
+    </section>
     <section id="abstract" class="paper-text" aria-labelledby="abstract-title">
       <h2 id="abstract-title">Abstract</h2>
       <p>Code-as-Policies enables vision-language models (VLMs) to perform robotic manipulation by generating code that coordinates perception and control. However, existing coding agents typically rely on visual and proprioceptive signals, while lacking mechanisms to manage and reuse tactile information for contact-rich manipulation.
@@ -85,9 +85,75 @@
       Corresponding to these three operations, TouchMem integrates three components: tactile representation, memory compression, and memory retrieval.
       Specifically, the representation module acquires contact information by encoding raw sensor readings into compact physical features for code generation.
       Memory compression remembers interaction histories under a limited context budget as concise contact records and reusable skills, while memory retrieval reuses relevant records and skills verified against online sensor feedback for closed-loop control.
-      To validate TouchMem, we build OpenTacMem, an eight-task simulation benchmark, and compare different representations and memory mechanisms across this benchmark and two real-world robot tasks.
-      Experiments show that TouchMem reaches 86.3% and 77.5% average success in representation and memory evaluations on OpenTacMem, while also outperforming baselines on real-world tasks.</p>
+      To validate TouchMem, we build TouchMem-Bench, an eight-task simulation benchmark, and compare different representations and memory mechanisms across this benchmark and two real-world robot tasks.
+      Experiments show that TouchMem reaches 86.3% and 77.5% average success in representation and memory evaluations on TouchMem-Bench, while also outperforming baselines on real-world tasks.</p>
     </section>
+    <section id="method" class="section" aria-labelledby="method-title">
+      <h2 id="method-title">Method</h2>
+      <p class="section-intro">From fleeting contact to reusable experience, with every skill checked against live touch.</p>
+      <figure class="paper-figure">
+        <div class="paper-frame"><a href="assets/figure-1.png" target="_blank" rel="noopener" aria-label="Open Figure 1 at full resolution"><img src="assets/figure-1.png" width="1775" height="900" loading="lazy" decoding="async" alt="Shared embodied coding pipeline and a comparison: existing agents reuse raw touch and logs blindly; TouchMem uses compact tactile representations and online-verified skills."></a></div>
+        <figcaption><strong>Figure 1.</strong> Compact tactile representations and reusable memory give coding agents online-verified skills.</figcaption>
+      </figure>
+      <ol class="steps" aria-label="Three components of TouchMem">
+        <li><h3>Acquire</h3><p>Encode raw touch as compact physical features that code can query.</p></li>
+        <li><h3>Remember</h3><p>Compress contact histories into concise records and reusable skills.</p></li>
+        <li><h3>Reuse</h3><p>Retrieve relevant experience and verify it against live tactile feedback.</p></li>
+      </ol>
+      <figure class="paper-figure">
+        <div class="paper-frame"><a href="assets/figure-2.png" target="_blank" rel="noopener" aria-label="Open Figure 2 at full resolution"><img src="assets/figure-2.png" width="2115" height="1065" loading="lazy" decoding="async" alt="TouchMem architecture: tactile representation, memory compression, and memory retrieval connect a frozen VLM coding agent to a live touch check that reuses consistent skills or adapts code."></a></div>
+        <figcaption><strong>Figure 2.</strong> The TouchMem loop: acquire physical features, remember contact experience, and reuse verified skills.</figcaption>
+      </figure>
+    </section>
+    <section id="demos" class="section" aria-labelledby="demos-title">
+      <h2 id="demos-title">Demonstrations</h2>
+      <p class="section-intro">Tactile feedback in real-world manipulation and simulated contact-rich tasks.</p>
+      <div class="demo-grid">
+        <figure class="demo">
+          <video class="demo-media" controls autoplay muted loop playsinline preload="metadata" tabindex="0" width="960" height="540" poster="assets/bulb-tightening.jpg" aria-label="Bulb Tightening: tactile stopping">
+            <source src="assets/bulb-tightening.mp4" type="video/mp4">
+            <a href="assets/bulb-tightening.mp4">Watch Bulb Tightening</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Bulb Tightening</h3><span class="tag">Real robot</span></div><p>Tactile stopping</p></figcaption>
+        </figure>
+        <figure class="demo">
+          <video class="demo-media" controls autoplay muted loop playsinline preload="metadata" tabindex="0" width="960" height="540" poster="assets/weight-sorting.jpg" aria-label="Weight Sorting: shear reveals weight">
+            <source src="assets/weight-sorting.mp4" type="video/mp4">
+            <a href="assets/weight-sorting.mp4">Watch Weight Sorting</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Weight Sorting</h3><span class="tag">Real robot</span></div><p>Shear reveals weight</p></figcaption>
+        </figure>
+        <figure class="demo">
+          <img class="demo-media" src="assets/piano-playing.jpg" width="476" height="268" loading="lazy" decoding="async" alt="A simulated robot hand pressing piano keys with tactile force feedback.">
+          <figcaption><div class="demo-title"><h3>Piano Playing</h3><span class="tag">Simulation · Still</span></div><p>Force-guided notes</p></figcaption>
+        </figure>
+        <figure class="demo">
+          <video class="demo-media" controls autoplay muted loop playsinline preload="metadata" tabindex="0" width="960" height="540" poster="assets/blind-retrieval.jpg" aria-label="Blind Retrieval: texture-guided retrieval">
+            <source src="assets/blind-retrieval.mp4" type="video/mp4">
+            <a href="assets/blind-retrieval.mp4">Watch Blind Retrieval</a>
+          </video>
+          <figcaption><div class="demo-title"><h3>Blind Retrieval</h3><span class="tag">Simulation</span></div><p>Texture-guided retrieval</p></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="bibtex" class="section" aria-labelledby="bibtex-title">
+      <h2 id="bibtex-title">BibTeX</h2>
+      <div class="citation-card">
+        <div class="citation-toolbar"><a href="https://arxiv.org/abs/2612.01109">arXiv:2612.01109</a><button class="copy-button" id="copy-bibtex" type="button" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <pre tabindex="0" aria-label="BibTeX citation"><code id="bibtex-code">@misc{li2026touchmem,
+  title         = {{TouchMem}: Improving Embodied Coding Agents with Tactile Memory},
+  author        = {Jizhong Li and Mufan Shi and Nan Min and DaLi Zhou and
+                   Shunlin Lu and Ziyi Ye and Zuxuan Wu and Yu-Gang Jiang},
+  year          = {2026},
+  eprint        = {2612.01109},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.01109}
+}</code></pre>
+      </div>
+      <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+    </section>
+    <footer>TouchMem · Fudan University &amp; NeoteAI. Built on CaP-X.</footer>
   </main>
 </body>
 </html>
