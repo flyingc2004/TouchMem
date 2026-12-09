@@ -104,6 +104,80 @@
       "duration_s": 3.8,
       "bytes": 119208,
       "editing": "Silent; subtitle-free framing; ordinary camera view for simulation recordings; no generated or interpolated physical states."
+    },
+    {
+      "slug": "sim-weight",
+      "title": "Weight Sorting",
+      "group": "CC tactile-skill pilot",
+      "source_type": "recorded simulation observation frames",
+      "task": "weight_classify",
+      "seed": 44001,
+      "native_success": true,
+      "source_path": "/mnt/data/ljz/opentacbench/logger2skill-initial21-weight/20261108T022347Z_premove_rerun/cc/round_001/weight_classify/client/trial_01_taskcompleted_1/video_combined.mp4",
+      "source_filename": "video_combined.mp4",
+      "source_sha256": "01920a14aafcbddde50a98101116549e483ae0eecdc90d303e3a47b816e691f0",
+      "native_success_evidence": "/mnt/data/ljz/opentacbench/logger2skill-initial21-weight/20261108T022347Z_premove_rerun/cc/round_001/weight_classify/episode_record.json",
+      "native_success_field": "case.final_success",
+      "summary_path": "/mnt/data/ljz/opentacbench/logger2skill-initial21-weight/20261108T022347Z_premove_rerun/cc/round_001/weight_classify/client/trial_01_taskcompleted_1/summary.txt",
+      "library_before": {
+        "version": "episode_weight_classify_44000",
+        "sha256": "ee71c928e37c79e0a557929de4cfb45c0e369def8c4b11c85e46bc6cd8d91bbb"
+      },
+      "interpretation_limit": "Illustrative successful CC-pilot execution; not asserted to be a rollout of the final paper B30 library or continuous physics-rate recording.",
+      "source_duration_s": 0.9,
+      "source_frame_count": 9,
+      "source_resolution": "1120x320",
+      "crop_xywh": [
+        0,
+        25,
+        480,
+        270
+      ],
+      "playback_speed": 0.16666666666666666,
+      "end_hold_s": 0.5,
+      "editing": "Retain all source observation frames, crop the ordinary scene camera, and repeat existing frames for slower playback. No motion interpolation or synthetic physical states.",
+      "file": "sim-weight.mp4",
+      "poster": "sim-weight.jpg",
+      "video_sha256": "332069b6b0775f8da4b01675ed4f374cb74dcca0b40db43aeb2b56bdb2203e0e",
+      "duration_s": 5.9,
+      "bytes": 90768
+    },
+    {
+      "slug": "sim-hardness",
+      "title": "Hardness Classification",
+      "group": "CC tactile-skill pilot",
+      "source_type": "recorded simulation observation frames",
+      "task": "hardness_classify",
+      "seed": 44004,
+      "native_success": true,
+      "source_path": "/mnt/data/ljz/opentacbench/logger2skill-probing-hardness-5seed/20261108T202829Z/cc/round_004/hardness_classify/client/trial_01_taskcompleted_1/video_combined.mp4",
+      "source_filename": "video_combined.mp4",
+      "source_sha256": "789cda67b64a82017a97e22edd740639000271edf3d564868207e7b9608712dd",
+      "native_success_evidence": "/mnt/data/ljz/opentacbench/logger2skill-probing-hardness-5seed/20261108T202829Z/cc/round_004/hardness_classify/episode_record.json",
+      "native_success_field": "case.final_success",
+      "summary_path": "/mnt/data/ljz/opentacbench/logger2skill-probing-hardness-5seed/20261108T202829Z/cc/round_004/hardness_classify/client/trial_01_taskcompleted_1/summary.txt",
+      "library_before": {
+        "version": "episode_hardness_classify_44003",
+        "sha256": "d2155101086b0903017dba82229f727b8a096ff6d05a434d039f5042128902a6"
+      },
+      "interpretation_limit": "Illustrative successful CC-pilot execution; not asserted to be a rollout of the final paper B30 library or continuous physics-rate recording.",
+      "source_duration_s": 1.1,
+      "source_frame_count": 11,
+      "source_resolution": "1120x320",
+      "crop_xywh": [
+        0,
+        25,
+        480,
+        270
+      ],
+      "playback_speed": 0.16666666666666666,
+      "end_hold_s": 0.5,
+      "editing": "Retain all source observation frames, crop the ordinary scene camera, and repeat existing frames for slower playback. No motion interpolation or synthetic physical states.",
+      "file": "sim-hardness.mp4",
+      "poster": "sim-hardness.jpg",
+      "video_sha256": "029e5da81d5dd8a96d0a19b05090ba9328c289f6a127840b016c8501be19a9fe",
+      "duration_s": 7.1,
+      "bytes": 103020
     }
   ],
   "notes": [
@@ -111,5 +185,31 @@
     "Videos are illustrative runs and are not paired causal comparisons.",
     "Real-robot clips are excerpts of the supplied project overview; original source video remains available on the page.",
     "Slow motion duplicates existing frames without synthesizing intermediate states."
+  ],
+  "reserved_slots": [
+    {
+      "slug": "sim-roughness",
+      "reason": "Only baseline/ablation or obsolete-sensor successful recordings found; do not label as the current TouchMem run."
+    },
+    {
+      "slug": "sim-compositional",
+      "reason": "Only baseline/ablation or obsolete-sensor successful recordings found; do not label as the current TouchMem run."
+    },
+    {
+      "slug": "sim-piano",
+      "reason": "Only baseline/ablation or obsolete-sensor successful recordings found; do not label as the current TouchMem run."
+    },
+    {
+      "slug": "sim-blind",
+      "reason": "Only baseline/ablation or obsolete-sensor successful recordings found; do not label as the current TouchMem run."
+    },
+    {
+      "slug": "sim-strap",
+      "reason": "Only a short DS ablation success found; 31 native controller MP4 containers have no video frames. No full-method success recording verified."
+    },
+    {
+      "slug": "lift-can",
+      "reason": "No Lift Can recording or matching native-success run found in searched local experiment/video directories."
+    }
   ]
 }

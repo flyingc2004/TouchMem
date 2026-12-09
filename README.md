@@ -35,7 +35,7 @@ Official project website for **TouchMem: Improving Embodied Coding Agents with T
 
 The `#demos` section organizes all paper videos into five visual groups:
 1. **Real-World Manipulation** (`2-column` grid — 2 clips live)
-2. **TouchMem-Bench: Property & Composition** (`4-column` grid — 4 slots reserved)
+2. **TouchMem-Bench: Property & Composition** (`4-column` grid — 2 clips live, 2 slots reserved)
 3. **TouchMem-Bench: Contact-Guided Manipulation** (`4-column` grid — 1 clip live, 3 slots reserved)
 4. **Zero-Demo Cross-Benchmark Transfer** (`2-column` grid — 1 clip live, 1 slot reserved)
 5. **Failure Analysis (Baseline & Ablation)** (`2-column` grid — 2 clips live)
@@ -46,9 +46,9 @@ The `#demos` section organizes all paper videos into five visual groups:
 | :--- | :--- | :--- | :--- |
 | Real-World | Bulb Tightening | `assets/demos/real-bulb.mp4` | Live |
 | Real-World | Weight Sorting | `assets/demos/real-weight.mp4` | Live |
-| Property & Composition | Weight Sorting | `assets/demos/sim-weight.mp4` | Reserved slot |
+| Property & Composition | Weight Sorting | `assets/demos/sim-weight.mp4` | Live |
 | Property & Composition | Roughness Ranking | `assets/demos/sim-roughness.mp4` | Reserved slot |
-| Property & Composition | Hardness Classification | `assets/demos/sim-hardness.mp4` | Reserved slot |
+| Property & Composition | Hardness Classification | `assets/demos/sim-hardness.mp4` | Live |
 | Property & Composition | Compositional Matching | `assets/demos/sim-compositional.mp4` | Reserved slot |
 | Contact-Guided | Bulb Tightening | `assets/demos/sim-bulb.mp4` | Live |
 | Contact-Guided | Piano Playing | `assets/demos/sim-piano.mp4` | Reserved slot |
@@ -58,6 +58,8 @@ The `#demos` section organizes all paper videos into five visual groups:
 | Zero-Demo Transfer | Lift Can | `assets/demos/lift-can.mp4` | Reserved slot |
 | Failure Analysis | Bulb Fracture (`SkillOpt`) | `assets/demos/skillopt-bulb-fracture.mp4` | Live |
 | Failure Analysis | Transfer Collision (Uncurated) | `assets/demos/full-library-transfer-failure.mp4` | Live |
+
+The Weight Sorting and Hardness Classification clips are successful CC-pilot observation recordings (seeds 44001 and 44004). All 9 and 11 recorded frames are retained, respectively, with slower playback and no motion interpolation; they are not continuous physics-rate recordings. Full provenance is in `assets/demos/sources.json`.
 
 ### How to Activate Newly Uploaded Videos
 
