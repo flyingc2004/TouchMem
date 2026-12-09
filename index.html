@@ -260,7 +260,7 @@
     <section id="demos" class="section" aria-labelledby="demos-title">
       <div class="section-head">
         <h2 id="demos-title">Demonstrations</h2>
-        <p class="section-intro">Task executions across real-world manipulation, TouchMem-Bench's eight simulation tasks, zero-demo external transfer, and baseline failure comparisons.</p>
+        <p class="section-intro">Task overview and representative executions across real-world manipulation, TouchMem-Bench's eight simulation tasks, cross-benchmark transfer, and illustrative failure cases.</p>
       </div>
 
       <div class="task-subsection">
@@ -319,10 +319,13 @@
             </figcaption>
           </figure>
 
-          <figure class="demo is-slot">
-            <div class="video-slot" data-slot-file="assets/demos/sim-roughness.mp4">
-              <span class="slot-badge">Video Slot</span>
-              <code>assets/demos/sim-roughness.mp4</code>
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/sim-roughness.jpg" aria-label="Roughness Ranking successful task demonstration">
+                <source src="assets/demos/sim-roughness.mp4" type="video/mp4">
+                <a href="assets/demos/sim-roughness.mp4">Download the Roughness Ranking video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
             </div>
             <figcaption>
               <div class="demo-title"><h4>Roughness Ranking</h4><span class="tag">86.7% SR</span></div>
@@ -344,10 +347,13 @@
             </figcaption>
           </figure>
 
-          <figure class="demo is-slot">
-            <div class="video-slot" data-slot-file="assets/demos/sim-compositional.mp4">
-              <span class="slot-badge">Video Slot</span>
-              <code>assets/demos/sim-compositional.mp4</code>
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/sim-compositional.jpg" aria-label="Compositional Matching successful task demonstration">
+                <source src="assets/demos/sim-compositional.mp4" type="video/mp4">
+                <a href="assets/demos/sim-compositional.mp4">Download the Compositional Matching video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
             </div>
             <figcaption>
               <div class="demo-title"><h4>Compositional Matching</h4><span class="tag">73.3% SR</span></div>
@@ -377,10 +383,13 @@
             </figcaption>
           </figure>
 
-          <figure class="demo is-slot">
-            <div class="video-slot" data-slot-file="assets/demos/sim-piano.mp4">
-              <span class="slot-badge">Video Slot</span>
-              <code>assets/demos/sim-piano.mp4</code>
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/sim-piano.jpg" aria-label="Piano Playing successful task demonstration">
+                <source src="assets/demos/sim-piano.mp4" type="video/mp4">
+                <a href="assets/demos/sim-piano.mp4">Download the Piano Playing video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
             </div>
             <figcaption>
               <div class="demo-title"><h4>Piano Playing</h4><span class="tag">93.3% SR</span></div>
@@ -388,10 +397,13 @@
             </figcaption>
           </figure>
 
-          <figure class="demo is-slot">
-            <div class="video-slot" data-slot-file="assets/demos/sim-blind.mp4">
-              <span class="slot-badge">Video Slot</span>
-              <code>assets/demos/sim-blind.mp4</code>
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/sim-blind.jpg" aria-label="Blind Retrieval successful task demonstration">
+                <source src="assets/demos/sim-blind.mp4" type="video/mp4">
+                <a href="assets/demos/sim-blind.mp4">Download the Blind Retrieval video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
             </div>
             <figcaption>
               <div class="demo-title"><h4>Blind Retrieval</h4><span class="tag">90.0% SR</span></div>
@@ -399,10 +411,13 @@
             </figcaption>
           </figure>
 
-          <figure class="demo is-slot">
-            <div class="video-slot" data-slot-file="assets/demos/sim-strap.mp4">
-              <span class="slot-badge">Video Slot</span>
-              <code>assets/demos/sim-strap.mp4</code>
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/sim-strap.jpg" aria-label="Strap Pulling successful task demonstration">
+                <source src="assets/demos/sim-strap.mp4" type="video/mp4">
+                <a href="assets/demos/sim-strap.mp4">Download the Strap Pulling video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
             </div>
             <figcaption>
               <div class="demo-title"><h4>Strap Pulling</h4><span class="tag">90.0% SR</span></div>
@@ -417,7 +432,7 @@
           <h3>Zero-Demo Cross-Benchmark Transfer</h3>
           <span class="subsection-meta">OpenViTac &amp; UniVTAC · 16 frozen transfer skills · 81× fewer tokens</span>
         </div>
-        <div class="demo-grid two">
+        <div class="demo-grid one">
           <figure class="demo">
             <div class="video-shell">
               <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/can-select.jpg" aria-label="Successful Can Select execution using sixteen frozen transfer skills">
@@ -432,16 +447,6 @@
             </figcaption>
           </figure>
 
-          <figure class="demo is-slot">
-            <div class="video-slot" data-slot-file="assets/demos/lift-can.mp4">
-              <span class="slot-badge">Video Slot</span>
-              <code>assets/demos/lift-can.mp4</code>
-            </div>
-            <figcaption>
-              <div class="demo-title"><h4>Lift Can</h4><span class="tag">Frozen Transfer · 90.0% SR</span></div>
-              <p>Reuses slip-guarded grasp verification on an unseen external benchmark without demonstrations.</p>
-            </figcaption>
-          </figure>
         </div>
       </div>
 

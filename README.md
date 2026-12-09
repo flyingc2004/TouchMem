@@ -35,9 +35,9 @@ Official project website for **TouchMem: Improving Embodied Coding Agents with T
 
 The `#demos` section organizes all paper videos into five visual groups:
 1. **Real-World Manipulation** (`2-column` grid — 2 clips live)
-2. **TouchMem-Bench: Property & Composition** (`4-column` grid — 2 clips live, 2 slots reserved)
-3. **TouchMem-Bench: Contact-Guided Manipulation** (`4-column` grid — 1 clip live, 3 slots reserved)
-4. **Zero-Demo Cross-Benchmark Transfer** (`2-column` grid — 1 clip live, 1 slot reserved)
+2. **TouchMem-Bench: Property & Composition** (`4-column` grid — 4 clips live)
+3. **TouchMem-Bench: Contact-Guided Manipulation** (`4-column` grid — 4 clips live)
+4. **Zero-Demo Cross-Benchmark Transfer** (`centered single-card` layout — Can Select live)
 5. **Failure Analysis (Baseline & Ablation)** (`2-column` grid — 2 clips live)
 
 ### Video Slot File Mapping
@@ -47,32 +47,28 @@ The `#demos` section organizes all paper videos into five visual groups:
 | Real-World | Bulb Tightening | `assets/demos/real-bulb.mp4` | Live |
 | Real-World | Weight Sorting | `assets/demos/real-weight.mp4` | Live |
 | Property & Composition | Weight Sorting | `assets/demos/sim-weight.mp4` | Live |
-| Property & Composition | Roughness Ranking | `assets/demos/sim-roughness.mp4` | Reserved slot |
+| Property & Composition | Roughness Ranking | `assets/demos/sim-roughness.mp4` | Live |
 | Property & Composition | Hardness Classification | `assets/demos/sim-hardness.mp4` | Live |
-| Property & Composition | Compositional Matching | `assets/demos/sim-compositional.mp4` | Reserved slot |
+| Property & Composition | Compositional Matching | `assets/demos/sim-compositional.mp4` | Live |
 | Contact-Guided | Bulb Tightening | `assets/demos/sim-bulb.mp4` | Live |
-| Contact-Guided | Piano Playing | `assets/demos/sim-piano.mp4` | Reserved slot |
-| Contact-Guided | Blind Retrieval | `assets/demos/sim-blind.mp4` | Reserved slot |
-| Contact-Guided | Strap Pulling | `assets/demos/sim-strap.mp4` | Reserved slot |
+| Contact-Guided | Piano Playing | `assets/demos/sim-piano.mp4` | Live |
+| Contact-Guided | Blind Retrieval | `assets/demos/sim-blind.mp4` | Live |
+| Contact-Guided | Strap Pulling | `assets/demos/sim-strap.mp4` | Live |
 | Zero-Demo Transfer | Can Select | `assets/demos/can-select.mp4` | Live |
-| Zero-Demo Transfer | Lift Can | `assets/demos/lift-can.mp4` | Reserved slot |
+| Zero-Demo Transfer | Lift Can | `assets/demos/lift-can.mp4` | Not displayed — no local recording |
 | Failure Analysis | Bulb Fracture (`SkillOpt`) | `assets/demos/skillopt-bulb-fracture.mp4` | Live |
 | Failure Analysis | Transfer Collision (Uncurated) | `assets/demos/full-library-transfer-failure.mp4` | Live |
 
 The Weight Sorting and Hardness Classification clips are successful CC-pilot observation recordings (seeds 44001 and 44004). All 9 and 11 recorded frames are retained, respectively, with slower playback and no motion interpolation; they are not continuous physics-rate recordings. Full provenance is in `assets/demos/sources.json`.
 
-### How to Activate Newly Uploaded Videos
+All eight TouchMem-Bench tasks now have successful task illustrations. Roughness, compositional matching, piano, and blind retrieval use SkillOpt recordings; strap pulling uses a DS feature-ablation recording. These clips illustrate the tasks rather than a paired method comparison. Actual run configurations and native-success evidence are recorded in `assets/demos/sources.json`. Lift Can is not displayed because no local recording was found; no empty video placeholders are rendered.
 
-1. Copy your encoded `.mp4` files into `assets/demos/` using the filenames in the table above.
-2. Open `site.js` and uncomment the corresponding path(s) inside `UPLOADED_SLOT_VIDEOS` at the top of the file:
-   ```js
-   const UPLOADED_SLOT_VIDEOS = new Set([
-     'assets/demos/sim-weight.mp4',
-     'assets/demos/sim-piano.mp4',
-     // ...
-   ]);
-   ```
-   The corresponding placeholder card(s) will automatically switch to interactive, viewport-autoplaying `<video>` cards.
+### How to Add Newly Uploaded Videos
+
+1. Copy the encoded `.mp4` and its matching first-frame `.jpg` into `assets/demos/`.
+2. Add a `.demo` card in `index.html`, following the existing `.video-shell`, `<video>`, poster, and play-button structure.
+3. Add the actual source configuration, success evidence, and interpretation limit to `assets/demos/sources.json`, then update the status table above.
+4. Only reference files that are present. No `site.js` change is needed for a regular video card.
 
 ### Recommended `ffmpeg` Encoding (Matches Existing Clips)
 

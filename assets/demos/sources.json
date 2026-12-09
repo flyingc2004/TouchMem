@@ -178,38 +178,206 @@
       "video_sha256": "029e5da81d5dd8a96d0a19b05090ba9328c289f6a127840b016c8501be19a9fe",
       "duration_s": 7.1,
       "bytes": 103020
+    },
+    {
+      "slug": "sim-roughness",
+      "title": "Roughness Ranking",
+      "purpose": "Successful task illustration, not a method-comparison example",
+      "group": "SkillOpt",
+      "source_type": "recorded simulation observation frames",
+      "task": "grasp_classify",
+      "seed": 44016,
+      "native_success": true,
+      "source_path": "/mnt/data/ljz/opentacbench/logger2skill-cross30-astra-xhigh-continuation/20261121T121247Z/skillopt/round_006/grasp_classify/execution_attempts/attempt_001/client/trial_01_taskcompleted_1/video_combined.mp4",
+      "source_filename": "video_combined.mp4",
+      "source_sha256": "d0f90ac4b4caea6846e80d876af196779360157524b5f4a20c95808edf517c80",
+      "native_success_evidence": "/mnt/data/ljz/opentacbench/logger2skill-cross30-astra-xhigh-continuation/20261121T121247Z/skillopt/round_006/grasp_classify/episode_record.json",
+      "native_success_field": "case.final_success",
+      "summary_path": "/mnt/data/ljz/opentacbench/logger2skill-cross30-astra-xhigh-continuation/20261121T121247Z/skillopt/round_006/grasp_classify/execution_attempts/attempt_001/client/trial_01_taskcompleted_1/summary.txt",
+      "source_duration_s": 2.4,
+      "source_frame_count": 24,
+      "source_start_s": 0.0,
+      "retained_source_frames": 24,
+      "crop_xywh": [
+        0,
+        25,
+        480,
+        270
+      ],
+      "playback_speed": 0.3333333333333333,
+      "editing": "Crop the ordinary scene camera; silent H.264. Repeated recorded frames set playback speed; no motion interpolation or synthetic physical states.",
+      "file": "sim-roughness.mp4",
+      "poster": "sim-roughness.jpg",
+      "video_sha256": "39f2f0538dbcec40ce3c4ff9b48afaebe88120a6295aff4c1af9499ebcf74a34",
+      "duration_s": 7.2,
+      "bytes": 130333,
+      "library_before": {
+        "version": "episode_grasp_classify_44015",
+        "sha256": "dc9c310e7f0adbe4c9ae2ada61ebee25d546d74835a76cae5eb0dd845da241e7"
+      },
+      "interpretation_limit": "Illustrative task execution from the recorded SkillOpt configuration; not a recording of the final TouchMem B30 model, and not a paired method comparison."
+    },
+    {
+      "slug": "sim-compositional",
+      "title": "Compositional Matching",
+      "purpose": "Successful task illustration, not a method-comparison example",
+      "group": "SkillOpt",
+      "source_type": "recorded simulation observation frames",
+      "task": "tactile_memory_match",
+      "seed": 44021,
+      "native_success": true,
+      "source_path": "/mnt/data/ljz/opentacbench/logger2skill-cross30-astra-xhigh-continuation/20261121T121247Z/skillopt/round_011/tactile_memory_match/execution_attempts/attempt_001/client/trial_01_taskcompleted_1/video_combined.mp4",
+      "source_filename": "video_combined.mp4",
+      "source_sha256": "b28e467b4897762de20195aea2224cd4cc5da6a71cab2ac7a8b814545af8467d",
+      "native_success_evidence": "/mnt/data/ljz/opentacbench/logger2skill-cross30-astra-xhigh-continuation/20261121T121247Z/skillopt/round_011/tactile_memory_match/episode_record.json",
+      "native_success_field": "case.final_success",
+      "summary_path": "/mnt/data/ljz/opentacbench/logger2skill-cross30-astra-xhigh-continuation/20261121T121247Z/skillopt/round_011/tactile_memory_match/execution_attempts/attempt_001/client/trial_01_taskcompleted_1/summary.txt",
+      "source_duration_s": 4.2,
+      "source_frame_count": 42,
+      "source_start_s": 0.0,
+      "retained_source_frames": 42,
+      "crop_xywh": [
+        0,
+        25,
+        480,
+        270
+      ],
+      "playback_speed": 0.5,
+      "editing": "Crop the ordinary scene camera; silent H.264. Repeated recorded frames set playback speed; no motion interpolation or synthetic physical states.",
+      "file": "sim-compositional.mp4",
+      "poster": "sim-compositional.jpg",
+      "video_sha256": "2dfe180d1e148f2fb8a6c26b7cff8c538d915e2e11c3db9fae9dac3d756f00a2",
+      "duration_s": 8.4,
+      "bytes": 180986,
+      "library_before": {
+        "version": "episode_grasp_classify_44015",
+        "sha256": "dc9c310e7f0adbe4c9ae2ada61ebee25d546d74835a76cae5eb0dd845da241e7"
+      },
+      "interpretation_limit": "Illustrative task execution from the recorded SkillOpt configuration; not a recording of the final TouchMem B30 model, and not a paired method comparison."
+    },
+    {
+      "slug": "sim-piano",
+      "title": "Piano Playing",
+      "purpose": "Successful task illustration, not a method-comparison example",
+      "group": "SkillOpt",
+      "source_type": "recorded simulation observation frames",
+      "task": "arm_shadow_piano",
+      "seed": 44008,
+      "native_success": true,
+      "source_path": "/mnt/data/ljz/opentacbench/logger2skill-initial21-eight-tasks/20261113T055507Z/skillopt/round_008/arm_shadow_piano/execution_attempts/attempt_001/client/trial_01_taskcompleted_1/video_combined.mp4",
+      "source_filename": "video_combined.mp4",
+      "source_sha256": "4888e9e0fbf41ac3cbebd48f6587879bddaadb74e9efefc46cae3c858ea209bc",
+      "native_success_evidence": "/mnt/data/ljz/opentacbench/logger2skill-initial21-eight-tasks/20261113T055507Z/skillopt/round_008/arm_shadow_piano/episode_record.json",
+      "native_success_field": "case.final_success",
+      "summary_path": "/mnt/data/ljz/opentacbench/logger2skill-initial21-eight-tasks/20261113T055507Z/skillopt/round_008/arm_shadow_piano/execution_attempts/attempt_001/client/trial_01_taskcompleted_1/summary.txt",
+      "source_duration_s": 3.7,
+      "source_frame_count": 37,
+      "source_start_s": 0.1,
+      "retained_source_frames": 36,
+      "crop_xywh": [
+        0,
+        0,
+        480,
+        320
+      ],
+      "playback_speed": 0.5,
+      "editing": "Crop the ordinary scene camera; silent H.264. Repeated recorded frames set playback speed; no motion interpolation or synthetic physical states. Omit the first noisy render-initialization frame.",
+      "file": "sim-piano.mp4",
+      "poster": "sim-piano.jpg",
+      "video_sha256": "0d4bb314b28467cf4f922dc9b01325dc2f588bcc7204c35b256fcee539698379",
+      "duration_s": 7.2,
+      "bytes": 235675,
+      "library_before": {
+        "version": "episode_bulb_tightening_44008",
+        "sha256": "97256ea5601e97770a17d2071366a60b114161105ebcaf998e06009ade276903"
+      },
+      "interpretation_limit": "Illustrative task execution from the recorded SkillOpt configuration; not a recording of the final TouchMem B30 model, and not a paired method comparison."
+    },
+    {
+      "slug": "sim-blind",
+      "title": "Blind Retrieval",
+      "purpose": "Successful task illustration, not a method-comparison example",
+      "group": "SkillOpt",
+      "source_type": "recorded simulation observation frames",
+      "task": "blind_pick_balls",
+      "seed": 44001,
+      "native_success": true,
+      "source_path": "/mnt/data/ljz/opentacbench/logger2skill-initial21-eight-tasks/20261112T151951Z/skillopt/round_001/blind_pick_balls/execution_attempts/attempt_001/client/trial_01_taskcompleted_1/video_combined.mp4",
+      "source_filename": "video_combined.mp4",
+      "source_sha256": "26332c2077cd24c7dcc18bb64765017e9f8c81f2f34bea3dbe7115c15436061e",
+      "native_success_evidence": "/mnt/data/ljz/opentacbench/logger2skill-initial21-eight-tasks/20261112T151951Z/skillopt/round_001/blind_pick_balls/episode_record.json",
+      "native_success_field": "case.final_success",
+      "summary_path": "/mnt/data/ljz/opentacbench/logger2skill-initial21-eight-tasks/20261112T151951Z/skillopt/round_001/blind_pick_balls/execution_attempts/attempt_001/client/trial_01_taskcompleted_1/summary.txt",
+      "source_duration_s": 9.7,
+      "source_frame_count": 97,
+      "source_start_s": 0.0,
+      "retained_source_frames": 97,
+      "crop_xywh": [
+        0,
+        0,
+        480,
+        320
+      ],
+      "playback_speed": 1.0,
+      "editing": "Crop the ordinary scene camera; silent H.264. Repeated recorded frames set playback speed; no motion interpolation or synthetic physical states.",
+      "file": "sim-blind.mp4",
+      "poster": "sim-blind.jpg",
+      "video_sha256": "bbca1f7f570534724b43b27e05f1689b9366af31679492cd8fef2487bda59741",
+      "duration_s": 9.7,
+      "bytes": 482846,
+      "library_before": {
+        "version": "episode_bulb_tightening_44001",
+        "sha256": "0b5317389815c1a1ccbac5fb70adb80127760cc69f3359e388653a2c22d3e8e7"
+      },
+      "interpretation_limit": "Illustrative task execution from the recorded SkillOpt configuration; not a recording of the final TouchMem B30 model, and not a paired method comparison."
+    },
+    {
+      "slug": "sim-strap",
+      "title": "Strap Pulling",
+      "purpose": "Successful task illustration, not a method-comparison example",
+      "group": "DS feature ablation",
+      "source_type": "recorded simulation observation frames",
+      "task": "tension_strap",
+      "seed": 8,
+      "native_success": true,
+      "source_path": "/mnt/data/ljz/opentacbench/tactile-feature-ablation/ds_30seed_resume_20261109T011419Z/runs/ds/tension_strap/seed_8/20261109T061417Z_18050/trial_08_taskcompleted_1/video_combined.mp4",
+      "source_filename": "video_combined.mp4",
+      "source_sha256": "42c97e6de86b610dc5c47b3bbddd1de5ee61e408a23d05360aca2fa582c70b38",
+      "native_success_evidence": "/mnt/data/ljz/opentacbench/tactile-feature-ablation/ds_30seed_resume_20261109T011419Z/runs/ds/tension_strap/seed_8/20261109T061417Z_18050/trial_08_taskcompleted_1/summary.txt",
+      "native_success_field": "Task Completed: True",
+      "summary_path": "/mnt/data/ljz/opentacbench/tactile-feature-ablation/ds_30seed_resume_20261109T011419Z/runs/ds/tension_strap/seed_8/20261109T061417Z_18050/trial_08_taskcompleted_1/summary.txt",
+      "source_duration_s": 1.9,
+      "source_frame_count": 19,
+      "source_start_s": 0.0,
+      "retained_source_frames": 19,
+      "crop_xywh": [
+        0,
+        0,
+        480,
+        270
+      ],
+      "playback_speed": 0.3333333333333333,
+      "editing": "Crop the ordinary scene camera; silent H.264. Repeated recorded frames set playback speed; no motion interpolation or synthetic physical states.",
+      "file": "sim-strap.mp4",
+      "poster": "sim-strap.jpg",
+      "video_sha256": "ed6193ac227115cfd5dbdb2827cdf4a09556d3022585aaec2dad08ba7253fe78",
+      "duration_s": 5.7,
+      "bytes": 128640,
+      "interpretation_limit": "Illustrative task execution from the recorded DS feature ablation configuration; not a recording of the final TouchMem B30 model, and not a paired method comparison."
     }
   ],
   "notes": [
     "Playback duration is not physical execution time.",
     "Videos are illustrative runs and are not paired causal comparisons.",
     "Real-robot clips are excerpts of the supplied project overview; original source video remains available on the page.",
-    "Slow motion duplicates existing frames without synthesizing intermediate states."
+    "Slow motion duplicates existing frames without synthesizing intermediate states.",
+    "The task gallery includes successful CC, frozen-library, SkillOpt, and feature-ablation executions; each clip preserves its actual source group and is presented as a task illustration."
   ],
-  "reserved_slots": [
-    {
-      "slug": "sim-roughness",
-      "reason": "Only baseline/ablation or obsolete-sensor successful recordings found; do not label as the current TouchMem run."
-    },
-    {
-      "slug": "sim-compositional",
-      "reason": "Only baseline/ablation or obsolete-sensor successful recordings found; do not label as the current TouchMem run."
-    },
-    {
-      "slug": "sim-piano",
-      "reason": "Only baseline/ablation or obsolete-sensor successful recordings found; do not label as the current TouchMem run."
-    },
-    {
-      "slug": "sim-blind",
-      "reason": "Only baseline/ablation or obsolete-sensor successful recordings found; do not label as the current TouchMem run."
-    },
-    {
-      "slug": "sim-strap",
-      "reason": "Only a short DS ablation success found; 31 native controller MP4 containers have no video frames. No full-method success recording verified."
-    },
+  "unavailable_clips": [
     {
       "slug": "lift-can",
-      "reason": "No Lift Can recording or matching native-success run found in searched local experiment/video directories."
+      "reason": "No Lift Can recording or matching native-success run found in searched local experiment/video directories.",
+      "displayed": false
     }
   ]
 }
