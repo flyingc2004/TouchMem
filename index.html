@@ -27,18 +27,21 @@
 </head>
 <body id="top">
   <a class="skip-link" href="#abstract">Skip to content</a>
+
   <div class="sticky-bar" id="sticky-bar" inert aria-hidden="true">
     <div class="sticky-inner">
       <a class="brand" href="#top" aria-label="TouchMem — back to top">Touch<span>Mem</span></a>
       <nav class="section-nav" aria-label="Page sections">
         <a href="#abstract">Abstract</a>
         <a href="#method">Method</a>
+        <a href="#results">Results</a>
         <a href="#demos">Demos</a>
         <a href="#bibtex">BibTeX</a>
       </nav>
-      <a class="sticky-paper" href="https://arxiv.org/pdf/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg><span>Paper</span></a>
+      <a class="sticky-paper" href="https://arxiv.org/pdf/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg><span>Paper</span></a>
     </div>
   </div>
+
   <main>
     <header class="hero-header" id="hero-header">
       <h1><span class="name">Touch<span>Mem</span></span><span class="title">Improving Embodied Coding Agents with Tactile Memory</span></h1>
@@ -58,26 +61,73 @@
         <li><sup>3</sup>NeoteAI</li>
       </ul>
       <nav class="resource-nav" aria-label="Project resources">
-        <a class="resource-button primary" href="https://arxiv.org/pdf/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg><span>Paper (PDF)</span></a>
-        <a class="resource-button" href="https://arxiv.org/abs/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7M21 3 11 13"/><path d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/></svg><span>arXiv</span></a>
-        <a class="resource-button" href="https://github.com/FVL-Repo/TouchMem"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg><span>Code</span></a>
+        <a class="resource-button primary" href="https://arxiv.org/pdf/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg><span>Paper (PDF)</span></a>
+        <a class="resource-button" href="https://arxiv.org/abs/2612.01109"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3h7v7M21 3 11 13"/><path d="M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/></svg><span>arXiv</span></a>
+        <a class="resource-button" href="https://github.com/FVL-Repo/TouchMem"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg><span>Code</span></a>
+        <a class="resource-button" href="#results"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 20V10M12 20V4M6 20v-6"/></svg><span>Results</span></a>
+        <a class="resource-button" href="#demos"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="5 3 19 12 5 21 5 3"/></svg><span>Videos</span></a>
       </nav>
     </header>
+
     <div class="hero-video-frame">
       <video id="video" controls playsinline preload="none" width="1920" height="1080" poster="assets/hero-cover.jpg" aria-label="TouchMem full project video, 1 minute 53 seconds">
         <source src="assets/touchmem-demo.mp4" type="video/mp4">
         <a href="assets/touchmem-demo.mp4">Download the TouchMem video</a>
       </video>
-      <button class="hero-play" id="play-project-video" type="button" hidden aria-label="Play full project video"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg></button>
+      <button class="hero-play" id="play-project-video" type="button" hidden aria-label="Play full project video (1:53)">
+        <span class="hero-play-circle"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m8 5 11 7-11 7Z" fill="currentColor"/></svg></span>
+        <span class="hero-play-meta">Watch Overview · 1:53</span>
+      </button>
     </div>
+
     <section class="summary" aria-label="TouchMem at a glance">
-      <p class="tldr"><strong>TL;DR</strong> TouchMem turns touch into reusable memory, enabling coding agents to acquire, remember, and reuse contact-rich manipulation skills.</p>
-      <dl class="metrics">
-        <div class="metric"><dt>Representation Avg. SR</dt><dd class="value">86.3%</dd><dd class="context">8 simulation tasks · Table 1</dd></div>
-        <div class="metric"><dt>Memory Avg. SR</dt><dd class="value">77.5%</dd><dd class="context">8 simulation tasks · Table 2</dd></div>
-        <div class="metric"><dt>Fewer VLM Tokens</dt><dd class="value">81×</dd><dd class="context">vs. GPT-6-Astra Direct · Table 3</dd></div>
-      </dl>
+      <p class="tldr"><strong>TL;DR</strong> TouchMem turns raw tactile signals into physical features and online-verified skills, enabling embodied coding agents to acquire, remember, and reuse contact-rich manipulation experience.</p>
+      <div class="kpi-grid" role="list" aria-label="Key experimental highlights">
+        <a class="kpi-card" role="listitem" href="#results">
+          <span class="kpi-value">86.3%</span>
+          <span class="kpi-text">
+            <strong>Representation Avg. SR</strong>
+            <small>8 TouchMem-Bench tasks with frozen skill library</small>
+          </span>
+        </a>
+        <a class="kpi-card" role="listitem" href="#results">
+          <span class="kpi-value">77.5%</span>
+          <span class="kpi-text">
+            <strong>Cross-Episode Memory SR</strong>
+            <small>30 sequential episodes accumulated from initial B<sub>0</sub></small>
+          </span>
+        </a>
+        <a class="kpi-card" role="listitem" href="#results">
+          <span class="kpi-value">86.7%</span>
+          <span class="kpi-text">
+            <strong>Zero-Demo External Transfer</strong>
+            <small>OpenViTac &amp; UniVTAC tasks without target demos</small>
+          </span>
+        </a>
+        <a class="kpi-card is-delta" role="listitem" href="#results">
+          <span class="kpi-value">+66.3%</span>
+          <span class="kpi-text">
+            <strong>Over Best Touch Baseline</strong>
+            <small>86.3% vs. 20.0% Octopi-1.5 text descriptions</small>
+          </span>
+        </a>
+        <a class="kpi-card is-delta" role="listitem" href="#results">
+          <span class="kpi-value">+9.2%</span>
+          <span class="kpi-text">
+            <strong>Over Best Memory Baseline</strong>
+            <small>vs. 68.3% Vanilla Skill (+32.1% vs. SkillOpt)</small>
+          </span>
+        </a>
+        <a class="kpi-card is-delta" role="listitem" href="#results">
+          <span class="kpi-value">81×</span>
+          <span class="kpi-text">
+            <strong>Fewer VLM Tokens</strong>
+            <small>12.1k vs. 983k tokens for GPT-6-Astra Direct</small>
+          </span>
+        </a>
+      </div>
     </section>
+
     <section id="abstract" class="paper-text" aria-labelledby="abstract-title">
       <h2 id="abstract-title">Abstract</h2>
       <p>Code-as-Policies enables vision-language models (VLMs) to perform robotic manipulation by generating code that coordinates perception and control. However, existing coding agents typically rely on visual and proprioceptive signals, while lacking mechanisms to manage and reuse tactile information for contact-rich manipulation.
@@ -88,79 +138,348 @@
       To validate TouchMem, we build TouchMem-Bench, an eight-task simulation benchmark, and compare different representations and memory mechanisms across this benchmark and two real-world robot tasks.
       Experiments show that TouchMem reaches 86.3% and 77.5% average success in representation and memory evaluations on TouchMem-Bench, while also outperforming baselines on real-world tasks.</p>
     </section>
+
     <section id="method" class="section" aria-labelledby="method-title">
-      <h2 id="method-title">Method</h2>
-      <p class="section-intro">From fleeting contact to reusable experience, with every skill checked against live touch.</p>
+      <div class="section-head">
+        <h2 id="method-title">Method</h2>
+        <p class="section-intro">From fleeting contact to reusable experience, with every skill checked against live touch.</p>
+      </div>
       <figure class="paper-figure">
-        <div class="paper-frame"><a href="assets/figure-1.png" target="_blank" rel="noopener" aria-label="Open Figure 1 at full resolution"><img src="assets/figure-1.png" width="1775" height="900" loading="lazy" decoding="async" alt="Shared embodied coding pipeline and a comparison: existing agents reuse raw touch and logs blindly; TouchMem uses compact tactile representations and online-verified skills."></a></div>
+        <div class="paper-frame">
+          <a class="zoomable-figure" href="assets/figure-1.png" target="_blank" rel="noopener" data-caption="Figure 1. Compact tactile representations and reusable memory give coding agents online-verified skills." aria-label="Zoom Figure 1">
+            <img src="assets/figure-1.png" width="1775" height="900" loading="lazy" decoding="async" alt="Shared embodied coding pipeline and a comparison: existing agents reuse raw touch and logs blindly; TouchMem uses compact tactile representations and online-verified skills.">
+            <span class="zoom-hint" aria-hidden="true">Click to zoom</span>
+          </a>
+        </div>
         <figcaption><strong>Figure 1.</strong> Compact tactile representations and reusable memory give coding agents online-verified skills.</figcaption>
       </figure>
+
       <ol class="steps" aria-label="Three components of TouchMem">
         <li><h3>Acquire</h3><p>Encode raw touch as compact physical features that code can query.</p></li>
         <li><h3>Remember</h3><p>Compress contact histories into concise records and reusable skills.</p></li>
         <li><h3>Reuse</h3><p>Retrieve relevant experience and verify it against live tactile feedback.</p></li>
       </ol>
+
       <figure class="paper-figure">
-        <div class="paper-frame"><a href="assets/figure-2.png" target="_blank" rel="noopener" aria-label="Open Figure 2 at full resolution"><img src="assets/figure-2.png" width="2115" height="1065" loading="lazy" decoding="async" alt="TouchMem architecture: tactile representation, memory compression, and memory retrieval connect a frozen VLM coding agent to a live touch check that reuses consistent skills or adapts code."></a></div>
+        <div class="paper-frame">
+          <a class="zoomable-figure" href="assets/figure-2.png" target="_blank" rel="noopener" data-caption="Figure 2. The TouchMem loop: acquire physical features, remember contact experience, and reuse verified skills." aria-label="Zoom Figure 2">
+            <img src="assets/figure-2.png" width="2115" height="1065" loading="lazy" decoding="async" alt="TouchMem architecture: tactile representation, memory compression, and memory retrieval connect a frozen VLM coding agent to a live touch check that reuses consistent skills or adapts code.">
+            <span class="zoom-hint" aria-hidden="true">Click to zoom</span>
+          </a>
+        </div>
         <figcaption><strong>Figure 2.</strong> The TouchMem loop: acquire physical features, remember contact experience, and reuse verified skills.</figcaption>
       </figure>
     </section>
+
+    <section id="results" class="section" aria-labelledby="results-title">
+      <div class="section-head">
+        <h2 id="results-title">Quantitative Results</h2>
+        <p class="section-intro">Evaluated under a two-stage protocol: frozen converged library B<sub>30</sub> for representation &amp; zero-demo transfer (Tables 1 &amp; 3), and sequential 30-seed accumulation from B<sub>0</sub> for cross-episode memory (Table 2).</p>
+      </div>
+
+      <div class="results-columns">
+        <article class="result-column">
+          <div class="result-col-head">
+            <span class="result-pill">RQ1 · Table 1</span>
+            <h3>Tactile Representations</h3>
+            <p>8 TouchMem-Bench tasks · 30 seeds/task (Avg. SR)</p>
+          </div>
+          <div class="bar-chart" aria-label="Tactile representation comparison">
+            <div class="bar-row"><span>Vision-Only</span><div><b style="width:10.8%"></b></div><em>10.8%</em></div>
+            <div class="bar-row"><span>Raw Sensor Maps</span><div><b style="width:12.5%"></b></div><em>12.5%</em></div>
+            <div class="bar-row"><span>Text (Octopi-1.5)</span><div><b style="width:20.0%"></b></div><em>20.0%</em></div>
+            <div class="bar-row accent"><span>TouchMem (7D)</span><div><b style="width:86.3%"></b></div><em>86.3%</em></div>
+          </div>
+          <table class="mini-result-table">
+            <thead>
+              <tr><th>Representation</th><th>Prop. (4)</th><th>Contact (4)</th><th>Avg.</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Vision / Raw Maps</td><td>25.0%</td><td>0.0%</td><td>12.5%</td></tr>
+              <tr><td>Text (Octopi-1.5)</td><td>40.0%</td><td>0.0%</td><td>20.0%</td></tr>
+              <tr><td>TouchMem (Ours)</td><td>84.2%</td><td>88.3%</td><td>86.3%</td></tr>
+              <tr class="highlight-row"><td>Contact-guided unlock</td><td colspan="2">0.0% across baselines</td><td>88.3%</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="result-column">
+          <div class="result-col-head">
+            <span class="result-pill">RQ2 · Table 2 &amp; S1</span>
+            <h3>Cross-Episode Memory</h3>
+            <p>30 sequential episodes from initial B<sub>0</sub> (Avg. SR)</p>
+          </div>
+          <div class="bar-chart" aria-label="Memory mechanism comparison">
+            <div class="bar-row"><span>Raw Log (K=1)</span><div><b style="width:39.2%"></b></div><em>39.2%</em></div>
+            <div class="bar-row"><span>SkillOpt</span><div><b style="width:45.4%"></b></div><em>45.4%</em></div>
+            <div class="bar-row"><span>Log Summary (K=3)</span><div><b style="width:57.9%"></b></div><em>57.9%</em></div>
+            <div class="bar-row"><span>Vanilla Skill Lib.</span><div><b style="width:68.3%"></b></div><em>68.3%</em></div>
+            <div class="bar-row accent"><span>TouchMem (Ours)</span><div><b style="width:77.5%"></b></div><em>77.5%</em></div>
+          </div>
+          <table class="mini-result-table">
+            <thead>
+              <tr><th>Multi-Stage Window</th><th>Log K=3</th><th>Vanilla</th><th>Ours</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Frozen Initial B<sub>0</sub></td><td>17.5%</td><td>17.5%</td><td>17.5%</td></tr>
+              <tr><td>Seeds 1–10</td><td>27.5%</td><td>37.5%</td><td>30.0%</td></tr>
+              <tr><td>Seeds 11–20</td><td>35.0%</td><td>35.0%</td><td>60.0%</td></tr>
+              <tr class="highlight-row"><td>Seeds 21–30 (4-task)</td><td>27.5%</td><td>45.0%</td><td>75.0%</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="result-column">
+          <div class="result-col-head">
+            <span class="result-pill">RQ3 · Table 3 &amp; S2</span>
+            <h3>Transfer &amp; Real Robot</h3>
+            <p>Zero-demo external transfer &amp; physical robot trials</p>
+          </div>
+          <div class="bar-chart" aria-label="External transfer and real-world comparison">
+            <div class="bar-row"><span>&pi;<sub>0.5</sub> (Transfer)</span><div><b style="width:53.5%"></b></div><em>53.5%</em></div>
+            <div class="bar-row"><span>FTP-1 (Transfer)</span><div><b style="width:57.5%"></b></div><em>57.5%</em></div>
+            <div class="bar-row"><span>GPT-6-Astra Direct</span><div><b style="width:75.0%"></b></div><em>75.0%</em></div>
+            <div class="bar-row accent"><span>TouchMem Transfer</span><div><b style="width:86.7%"></b></div><em>86.7%</em></div>
+            <div class="bar-row accent"><span>Real Bulb (20 trials)</span><div><b style="width:80.0%"></b></div><em>80.0%</em></div>
+          </div>
+          <table class="mini-result-table">
+            <thead>
+              <tr><th>Evaluation</th><th>Best Base</th><th>Ours</th><th>Delta</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Can Select + Lift Can</td><td>75.0%</td><td>86.7%</td><td>+11.7%</td></tr>
+              <tr><td>Transfer VLM Tokens</td><td>983k</td><td>12.1k</td><td>81×&darr;</td></tr>
+              <tr><td>Real Weight Sorting</td><td>60.0%</td><td>75.0%</td><td>+15.0%</td></tr>
+              <tr class="highlight-row"><td>Real Bulb Tightening</td><td>25.0%</td><td>80.0%</td><td>+55.0%</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+    </section>
+
     <section id="demos" class="section" aria-labelledby="demos-title">
-      <h2 id="demos-title">Demonstrations</h2>
-      <div class="demo-grid">
-        <figure class="demo">
-          <video class="demo-media" controls muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/real-bulb.jpg" aria-label="Real-robot bulb tightening, excerpt from the project overview">
-            <source src="assets/demos/real-bulb.mp4" type="video/mp4">
-            <a href="assets/demos/real-bulb.mp4">Download the bulb-tightening video</a>
-          </video>
-          <figcaption><div class="demo-title"><h3>Bulb Tightening</h3><span class="tag">Real robot</span></div></figcaption>
-        </figure>
-        <figure class="demo">
-          <video class="demo-media" controls muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/real-weight.jpg" aria-label="Real-robot weight sorting, excerpt from the project overview">
-            <source src="assets/demos/real-weight.mp4" type="video/mp4">
-            <a href="assets/demos/real-weight.mp4">Download the weight-sorting video</a>
-          </video>
-          <figcaption><div class="demo-title"><h3>Weight Sorting</h3><span class="tag">Real robot</span></div></figcaption>
-        </figure>
-        <figure class="demo">
-          <video class="demo-media" controls muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/sim-bulb.jpg" aria-label="Successful simulated bulb tightening using a frozen initial skill library">
-            <source src="assets/demos/sim-bulb.mp4" type="video/mp4">
-            <a href="assets/demos/sim-bulb.mp4">Download the simulated bulb-tightening video</a>
-          </video>
-          <figcaption><div class="demo-title"><h3>Bulb Tightening</h3><span class="tag">Frozen initial library</span></div></figcaption>
-        </figure>
-        <figure class="demo">
-          <video class="demo-media" controls muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/can-select.jpg" aria-label="Successful Can Select execution using sixteen frozen transfer skills">
-            <source src="assets/demos/can-select.mp4" type="video/mp4">
-            <a href="assets/demos/can-select.mp4">Download the Can Select video</a>
-          </video>
-          <figcaption><div class="demo-title"><h3>Can Select</h3><span class="tag">Frozen-skill transfer</span></div></figcaption>
-        </figure>
+      <div class="section-head">
+        <h2 id="demos-title">Demonstrations</h2>
+        <p class="section-intro">Task executions across real-world manipulation, TouchMem-Bench's eight simulation tasks, zero-demo external transfer, and baseline failure comparisons.</p>
+      </div>
+
+      <div class="task-subsection">
+        <div class="subsection-bar">
+          <h3>Real-World Manipulation</h3>
+          <span class="subsection-meta">2 physical tasks · 20 trials per task</span>
+        </div>
+        <div class="demo-grid two">
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/real-bulb.jpg" aria-label="Real-robot bulb tightening execution">
+                <source src="assets/demos/real-bulb.mp4" type="video/mp4">
+                <a href="assets/demos/real-bulb.mp4">Download the real-robot bulb-tightening video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Bulb Tightening</h4><span class="tag tag-real">Real Robot · 80.0% SR</span></div>
+              <p>Aligns and threads a fragile bulb using calibrated grip thresholds without glass slip or crush.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/real-weight.jpg" aria-label="Real-robot weight sorting execution">
+                <source src="assets/demos/real-weight.mp4" type="video/mp4">
+                <a href="assets/demos/real-weight.mp4">Download the real-robot weight-sorting video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Weight Sorting</h4><span class="tag tag-real">Real Robot · 75.0% SR</span></div>
+              <p>Sorts visually identical bottles by querying vertical tactile shear displacement upon lift.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="task-subsection">
+        <div class="subsection-bar">
+          <h3>TouchMem-Bench: Property &amp; Composition</h3>
+          <span class="subsection-meta">4 simulation tasks · Active physical probing &amp; multi-attribute matching</span>
+        </div>
+        <div class="demo-grid four">
+          <figure class="demo is-slot">
+            <div class="video-slot" data-slot-file="assets/demos/sim-weight.mp4">
+              <span class="slot-badge">Video Slot</span>
+              <code>assets/demos/sim-weight.mp4</code>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Weight Sorting</h4><span class="tag">86.7% SR</span></div>
+              <p>Classifies visually identical blocks via vertical marker shear under lift load.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo is-slot">
+            <div class="video-slot" data-slot-file="assets/demos/sim-roughness.mp4">
+              <span class="slot-badge">Video Slot</span>
+              <code>assets/demos/sim-roughness.mp4</code>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Roughness Ranking</h4><span class="tag">86.7% SR</span></div>
+              <p>Ranks surface textures through lateral sliding relief and ridge anisotropy.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo is-slot">
+            <div class="video-slot" data-slot-file="assets/demos/sim-hardness.mp4">
+              <span class="slot-badge">Video Slot</span>
+              <code>assets/demos/sim-hardness.mp4</code>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Hardness Classification</h4><span class="tag">90.0% SR</span></div>
+              <p>Distinguishes material compliance from normal indentation depth under controlled press.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo is-slot">
+            <div class="video-slot" data-slot-file="assets/demos/sim-compositional.mp4">
+              <span class="slot-badge">Video Slot</span>
+              <code>assets/demos/sim-compositional.mp4</code>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Compositional Matching</h4><span class="tag">73.3% SR</span></div>
+              <p>Combines multi-step tactile probing to pair cylinders matching joint physical attributes.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="task-subsection">
+        <div class="subsection-bar">
+          <h3>TouchMem-Bench: Contact-Guided Manipulation</h3>
+          <span class="subsection-meta">4 simulation tasks · Closed-loop tactile control (0.0% on all non-feature baselines)</span>
+        </div>
+        <div class="demo-grid four">
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/sim-bulb.jpg" aria-label="Successful simulated bulb tightening using a frozen initial skill library">
+                <source src="assets/demos/sim-bulb.mp4" type="video/mp4">
+                <a href="assets/demos/sim-bulb.mp4">Download the simulated bulb-tightening video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Bulb Tightening</h4><span class="tag">80.0% SR</span></div>
+              <p>Maintains safe pad depth (&ge;27.2 mm) while seating and rotating glass bulb into socket.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo is-slot">
+            <div class="video-slot" data-slot-file="assets/demos/sim-piano.mp4">
+              <span class="slot-badge">Video Slot</span>
+              <code>assets/demos/sim-piano.mp4</code>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Piano Playing</h4><span class="tag">93.3% SR</span></div>
+              <p>Executes multi-key chord sequences on a dexterous hand verified by fingertip contact depth.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo is-slot">
+            <div class="video-slot" data-slot-file="assets/demos/sim-blind.mp4">
+              <span class="slot-badge">Video Slot</span>
+              <code>assets/demos/sim-blind.mp4</code>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Blind Retrieval</h4><span class="tag">90.0% SR</span></div>
+              <p>Searches bin without wrist camera, separating wall contacts from graspable ball indentation.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo is-slot">
+            <div class="video-slot" data-slot-file="assets/demos/sim-strap.mp4">
+              <span class="slot-badge">Video Slot</span>
+              <code>assets/demos/sim-strap.mp4</code>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Strap Pulling</h4><span class="tag">90.0% SR</span></div>
+              <p>Calibrates unseen strap stiffness online to pull and hold target tension without slip.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="task-subsection">
+        <div class="subsection-bar">
+          <h3>Zero-Demo Cross-Benchmark Transfer</h3>
+          <span class="subsection-meta">OpenViTac &amp; UniVTAC · 16 frozen transfer skills · 81× fewer tokens</span>
+        </div>
+        <div class="demo-grid two">
+          <figure class="demo">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/can-select.jpg" aria-label="Successful Can Select execution using sixteen frozen transfer skills">
+                <source src="assets/demos/can-select.mp4" type="video/mp4">
+                <a href="assets/demos/can-select.mp4">Download the Can Select video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Can Select</h4><span class="tag tag-real">Frozen Transfer · 83.3% SR</span></div>
+              <p>Transfers frozen tactile probing skills zero-shot to select the target filled can.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo is-slot">
+            <div class="video-slot" data-slot-file="assets/demos/lift-can.mp4">
+              <span class="slot-badge">Video Slot</span>
+              <code>assets/demos/lift-can.mp4</code>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Lift Can</h4><span class="tag">Frozen Transfer · 90.0% SR</span></div>
+              <p>Reuses slip-guarded grasp verification on an unseen external benchmark without demonstrations.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="task-subsection">
+        <div class="subsection-bar">
+          <h3>Failure Analysis (Baseline &amp; Ablation)</h3>
+          <span class="subsection-meta">Illustrative failure cases without tactile grounding or skill curation</span>
+        </div>
+        <div class="demo-grid two">
+          <figure class="demo is-failure">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/skillopt-bulb-fracture.jpg" aria-label="Bulb fracture in a SkillOpt baseline run, shown at 0.15 times the recorded playback speed">
+                <source src="assets/demos/skillopt-bulb-fracture.mp4" type="video/mp4">
+                <a href="assets/demos/skillopt-bulb-fracture.mp4">Download the bulb-fracture video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Bulb Fracture</h4><span class="tag tag-warn">Baseline · SkillOpt (0.15×)</span></div>
+              <p>Illustrative SkillOpt baseline run driving grip depth to a 20.5 mm target past the glass fracture limit.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="demo is-failure">
+            <div class="video-shell">
+              <video class="demo-media" muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/full-library-transfer-failure.jpg" aria-label="Cylinder collision during compositional matching with the frozen full skill library">
+                <source src="assets/demos/full-library-transfer-failure.mp4" type="video/mp4">
+                <a href="assets/demos/full-library-transfer-failure.mp4">Download the transfer-collision video</a>
+              </video>
+              <button class="video-pill" type="button" aria-label="Toggle video playback">Play</button>
+            </div>
+            <figcaption>
+              <div class="demo-title"><h4>Transfer Collision</h4><span class="tag tag-warn">Ablation · Uncurated 69-Skill Pool</span></div>
+              <p>Uncurated frozen 69-skill pool (33 routed entries) induces excess trajectory motion and cylinder collision.</p>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
-    <section id="failures" class="section" aria-labelledby="failures-title">
-      <h2 id="failures-title">Failure Analysis</h2>
-      <div class="demo-grid">
-        <figure class="demo">
-          <video class="demo-media" controls muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/skillopt-bulb-fracture.jpg" aria-label="Bulb fracture in a SkillOpt baseline run, shown at 0.15 times the recorded playback speed">
-            <source src="assets/demos/skillopt-bulb-fracture.mp4" type="video/mp4">
-            <a href="assets/demos/skillopt-bulb-fracture.mp4">Download the bulb-fracture video</a>
-          </video>
-          <figcaption><div class="demo-title"><h3>Bulb Fracture</h3><span class="tag">SkillOpt · 0.15×</span></div></figcaption>
-        </figure>
-        <figure class="demo">
-          <video class="demo-media" controls muted loop playsinline preload="metadata" width="960" height="540" poster="assets/demos/full-library-transfer-failure.jpg" aria-label="Cylinder collision during compositional matching with the frozen full skill library">
-            <source src="assets/demos/full-library-transfer-failure.mp4" type="video/mp4">
-            <a href="assets/demos/full-library-transfer-failure.mp4">Download the transfer-collision video</a>
-          </video>
-          <figcaption><div class="demo-title"><h3>Transfer Collision</h3><span class="tag">Frozen full library</span></div></figcaption>
-        </figure>
-      </div>
-    </section>
-    <section id="bibtex" class="section" aria-labelledby="bibtex-title">
+
+    <section id="bibtex" class="section narrow-block" aria-labelledby="bibtex-title">
       <h2 id="bibtex-title">BibTeX</h2>
       <div class="citation-card">
-        <div class="citation-toolbar"><a href="https://arxiv.org/abs/2612.01109">arXiv:2612.01109</a><button class="copy-button" id="copy-bibtex" type="button" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
+        <div class="citation-toolbar"><a href="https://arxiv.org/abs/2612.01109">arXiv:2612.01109</a><button class="copy-button" id="copy-bibtex" type="button" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg><span>Copy</span></button></div>
         <pre tabindex="0" aria-label="BibTeX citation"><code id="bibtex-code">@misc{li2026touchmem,
   title         = {{TouchMem}: Improving Embodied Coding Agents with Tactile Memory},
   author        = {Jizhong Li and Mufan Shi and Nan Min and DaLi Zhou and
@@ -174,7 +493,16 @@
       </div>
       <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
     </section>
+
     <footer>TouchMem · Fudan University &amp; NeoteAI. Built on CaP-X.</footer>
   </main>
+
+  <dialog class="lightbox" id="figure-lightbox" aria-label="Zoomed figure view">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close zoomed figure">&times; Close</button>
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </dialog>
 </body>
 </html>
